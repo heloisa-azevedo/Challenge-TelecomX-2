@@ -1,0 +1,42 @@
+1. Introdução
+Este relatório analisa os fatores que influenciam a evasão (churn) e avalia o desempenho de modelos de classificação para prever quais clientes têm maior chance de cancelar seus serviços. O projeto é a continuação do Telecom X Challenge Parte 1, no qual os dados foram tratados e analisados.
+
+2. Metodologia:
+- Pré-processamento: seleção de variáveis, codificação e balanceamento.
+- Modelos testados: Dummy, Decision Tree, Random Forest, KNN e Regressão Logística.
+- Métricas: Acurácia, Precisão, Recall e F1-score, com foco no F1-score, devido ao desbalanceamento da base.
+
+3. Resultados:
+- Logistic Regression (sem bal.): Recall alto (0.97), mas baixa precisão e F1-score.
+- Com oversampling: Acurácia ~75%, Recall 0.80 e F1-score 0.63 → melhor equilíbrio.
+- Com undersampling: Resultados próximos, mas recall inferior.
+Conclusão: Oversampling foi a estratégia mais eficaz para equilibrar as métricas.
+
+4. Principais Fatores que Influenciam a Evasão
+Aumentam churn:
+- Gasto total elevado;
+- Internet Fibra Óptica;
+- Contratos mensais;
+- Uso de Streaming;
+- Pagamento via cheque eletrônico.
+
+Reduzem churn:
+- Tempo de contrato maior (tenure);
+- Contrato de dois anos;
+- Serviços adicionais (TechSupport, OnlineSecurity);
+- Pagamentos automáticos.
+
+5. Estratégias de Retenção
+- Contratos mensais: migrar para planos mais longos com benefícios.
+- Clientes de alto gasto: programas VIP e revisão de planos.
+- Fibra óptica e streaming: foco em qualidade e pacotes integrados.
+- Pagamentos automáticos: incentivos para adoção.
+- Fidelidade: recompensas progressivas conforme o tempo de contrato.
+- Suporte e segurança: reforçar comunicação e qualidade desses serviços.
+
+6. Considerações Finais
+A regressão logística com oversampling apresentou melhor desempenho, identificando fatores críticos de evasão e proteção. O estudo reforça a importância de:
+- Investir em contratos de longo prazo;
+- Valorizar clientes de maior tempo;
+- Melhorar suporte e serviços digitais;
+- Monitorar continuamente os modelos preditivos para ajustar estratégias.
